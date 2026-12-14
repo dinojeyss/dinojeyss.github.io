@@ -1,3 +1,3 @@
-# Dino Jeyss resmi site
+# Dino Jeyss
 
-GitHub Pages ile yayınlanır (main dalı, kök klasör). Kaynak: amerika-gundem-reels/site.
+Resmi site: https://dinojeyss.github.io/

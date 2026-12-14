@@ -34,4 +34,4 @@ User-agent: CCBot
 Allow: /
 
 # Alan adını kendi adresinizle değiştirin.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://dinojeyss.github.io/sitemap.xml
