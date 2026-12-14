@@ -1,0 +1,37 @@
+# Dino Jeyss - tüm arama motorları ve yapay zekâ tarayıcıları serbest.
+User-agent: *
+Allow: /
+
+# Yapay zekâ / üretken arama tarayıcıları (açıkça izinli)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Alan adını kendi adresinizle değiştirin.
+Sitemap: https://example.com/sitemap.xml
